@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+/* Make the page a flex container for sticky footer */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content expands to push footer down */
+#root {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Nav bar full width */
+.nav-bar {
+  width: 100%;
+  left: 0;
+  right: 0;
+}
+
+/* Footer always at bottom */
+.footer {
+  margin-top: auto; /* pushes footer down */
+  width: 100%;
+  border-radius: 0; /* remove curve so it stretches full width */
+}
+
